@@ -1,0 +1,26 @@
+h2{
+    border: 20px solid black;
+    width: 50%;
+}
+#outer{
+    height: 400px;
+    width: 400px;
+    background-color: pink;
+    margin: 50px;
+}
+#inner{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    margin: 10%;
+}
+button{
+    font-size: 50px;
+    border-radius: 15px;
+    border: 5px solid red;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+div{
+    font-size:2rem;
+}

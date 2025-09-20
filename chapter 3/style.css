@@ -1,0 +1,27 @@
+div{
+    height: 200px;
+    width: 500px;
+    background-color: pink;
+   /* border-width: 5px;
+    border-style: double;
+    border-color: black;*/
+    border: 5px solid blue;
+    border-left-color: yellow;
+    border-left-style: dotted;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    margin: 25px 300px;
+}
+h1{
+    border-width: 5px;
+    border-style: dotted;
+    border-color: aqua;
+}
+button{
+    border-radius: 15px;
+    /*padding-left: 10px;
+    padding-right: 10px;*/
+    padding:  25px 50px;
+}
